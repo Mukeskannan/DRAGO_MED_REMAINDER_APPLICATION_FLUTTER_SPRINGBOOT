@@ -1,0 +1,33 @@
+name: drago_medicine_remainder_guardian
+description: "Guardian app to track missed medicines"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.1
+
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1   
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/drago_dose_logo.png"  
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
